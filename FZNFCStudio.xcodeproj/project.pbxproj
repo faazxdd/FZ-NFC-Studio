@@ -10,7 +10,7 @@
   A10000000000000000000004 = {isa = PBXBuildFile; fileRef = A10000000000000000000014; };
   A10000000000000000000005 = {isa = PBXBuildFile; fileRef = A10000000000000000000015; };
   A10000000000000000000006 = {isa = PBXBuildFile; fileRef = A10000000000000000000016; };
-  A10000000000000000000007 = {isa = PBXBuildFile; fileRef = A10000000000000000000017; };
+  A10000000000000000000007 = {isa = PBXBuildFile; fileRef = A10000000000000000000018; };
   A10000000000000000000011 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FZNFCStudioApp.swift; sourceTree = "<group>"; };
   A10000000000000000000012 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
   A10000000000000000000013 = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NFCManager.swift; sourceTree = "<group>"; };
